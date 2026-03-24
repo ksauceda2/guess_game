@@ -10,7 +10,7 @@ function startGame() {
 
         if (guess === randomNumber) {
             alert("Correct! You guessed the number!");
-            return; // ends game early
+            return;
         }
         else if (guess > randomNumber) {
             alert("Too high!");
